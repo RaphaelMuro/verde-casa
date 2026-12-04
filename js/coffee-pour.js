@@ -4,11 +4,11 @@ const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 const brl = v => "R$ " + v.toFixed(2).replace(".", ",").replace(",00", "");
 
 const COFFEES = [
-  { id: "espresso", name: "Espresso", subtitle: "30 ml · intenso", price: 7, description: "Uma dose curta, encorpada, com crema dourada.", vessel: "demitasse", glaze: "verde", layers: [{ type: "espresso", amount: 0.72 }], crema: true },
-  { id: "coado", name: "Coado na hora", subtitle: "240 ml · suave", price: 12, description: "Passado devagar, do jeito que mineiro gosta.", vessel: "glass-mug", layers: [{ type: "water", amount: 0.54 }, { type: "espresso", amount: 0.24 }], crema: false, blend: 0.95 },
-  { id: "cappuccino", name: "Cappuccino da Casa", subtitle: "180 ml · aveludado", price: 14, description: "Espresso, leite vaporizado e coração de espuma.", vessel: "cup", layers: [{ type: "espresso", amount: 0.3 }, { type: "milk", amount: 0.44 }], foam: 0.14, art: "heart" },
-  { id: "latte", name: "Latte", subtitle: "300 ml · leve", price: 13, description: "Muito leite vaporizado e uma camada de café por cima.", vessel: "tall-glass", layers: [{ type: "espresso", amount: 0.25 }, { type: "milk", amount: 0.51 }], foam: 0.11, blend: 0.15 },
-  { id: "pingado", name: "Pingado", subtitle: "200 ml · de padaria", price: 9, description: "Café com leite na caneca, pra acompanhar pão de queijo.", vessel: "glass-mug", layers: [{ type: "espresso", amount: 0.32 }, { type: "milk", amount: 0.42 }], foam: 0.05, blend: 0.8 }
+  { id: "italiano", name: "Café Italiano", subtitle: "curto · intenso", price: 8, description: "Uma dose curta e encorpada, com crema dourada.", vessel: "demitasse", glaze: "verde", layers: [{ type: "espresso", amount: 0.72 }], crema: true },
+  { id: "coado", name: "Coado tradicional", subtitle: "passado na hora · suave", price: 6, description: "Passado devagar, do jeito que mineiro gosta.", vessel: "glass-mug", layers: [{ type: "water", amount: 0.54 }, { type: "espresso", amount: 0.24 }], crema: false, blend: 0.95 },
+  { id: "capuccino", name: "Capuccino Brasileiro", subtitle: "cremoso · já adoçado", price: 12, description: "Leite vaporizado com o preparado de capuccino feito na casa.", vessel: "cup", layers: [{ type: "espresso", amount: 0.3 }, { type: "milk", amount: 0.44 }], foam: 0.14, art: "heart" },
+  { id: "latte", name: "Latte da Casa", subtitle: "leve · com leite", price: 10, description: "Café coado tradicional com leite vaporizado.", vessel: "tall-glass", layers: [{ type: "espresso", amount: 0.25 }, { type: "milk", amount: 0.51 }], foam: 0.11, blend: 0.15 },
+  { id: "mineiro", name: "Moca Mineiro Verde Casa", subtitle: "da casa · doce de leite", price: 14, description: "Café italiano, leite vaporizado e doce de leite.", vessel: "glass-mug", layers: [{ type: "espresso", amount: 0.32 }, { type: "milk", amount: 0.42 }], foam: 0.05, blend: 0.8 }
 ];
 
 export function mountCoffeePour(onAdd) {
@@ -263,7 +263,7 @@ export function mountCoffeePour(onAdd) {
   }
 
     const svg = $("#cpmSvg"), list = $("#cpmList"), live = $("#cpmLive"), desc = $("#cpmDesc");
-  const items = COFFEES; let selectedId = "cappuccino"; const sim = new Map(); const spills = []; let raf = 0, nextKey = 1, shown = null;
+  const items = COFFEES; let selectedId = "capuccino"; const sim = new Map(); const spills = []; let raf = 0, nextKey = 1, shown = null;
   svg.innerHTML = defs() + `<rect x="0" y="${FLOOR - 36}" width="${W}" height="${H - FLOOR + 36}" fill="url(#${id("table")})"/><ellipse cx="${CX}" cy="${FLOOR + 2}" rx="170" ry="46" fill="url(#${id("pool")})"/><g id="cpmCups"></g><g id="cpmSpills">${'<circle r="0"/>'.repeat(SPILLS)}</g>`;
   const cupsG = $("#cpmCups"), spillG = $("#cpmSpills");
   function loop(){

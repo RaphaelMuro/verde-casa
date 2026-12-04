@@ -83,49 +83,88 @@ const ADD = {};
 mountCoffeePour(item => ADD.fn(item));
 
 const MENU = {
-  "Croissants": [
-    { id: "cr1", n: "Croissant de queijo minas com goiabada ao vinho", d: "Massa folhada, queijo minas e goiabada reduzida no vinho.", p: 22, fav: "o queridinho da casa" },
-    { id: "cr2", n: "Croissant de carne", d: "Carne desfiada bem temperada, servido quentinho.", p: 24, fav: "elogiado no Google" },
-    { id: "cr3", n: "Croissant de frango com requeijão", d: "Frango cremoso com requeijão e ervas frescas.", p: 22 },
-    { id: "cr4", n: "Croissant de chocolate", d: "Massa amanteigada com chocolate meio amargo.", p: 18 }
-  ],
-  "Bolos & doces": [
-    { id: "bo1", n: "Bolo de milho com goiabada", d: "Bolo caseiro de milho com goiabada e cobertura de brigadeiro de milho.", p: 16, fav: "receita da casa" },
-    { id: "bo2", n: "Bolo do dia", d: "Pergunte no balcão qual saiu do forno hoje.", p: 12 },
-    { id: "bo3", n: "Brownie", d: "Denso, úmido e com casquinha crocante.", p: 12 },
-    { id: "bo4", n: "Torta da semana", d: "Fatia da torta doce feita aqui mesmo.", p: 17 }
-  ],
-  "Salgados": [
-    { id: "pq1", n: "Pão de queijo especial", d: "Casquinha crocante e miolo macio, do jeito mineiro.", p: 8, fav: "especial da casa" },
-    { id: "pq2", n: "Pão de queijo recheado", d: "Pernil, linguiça ou requeijão com goiabada.", p: 14 },
-    { id: "pq3", n: "Quiche", d: "Massa amanteigada com o recheio do dia.", p: 19 },
-    { id: "pq4", n: "Torrada da casa", d: "Pão de fermentação natural, manteiga de ervas e queijo.", p: 21 }
+  "Cafés & chás": [
+    { id: "q1", n: "Coado tradicional", d: "", p: 6 },
+    { id: "q2", n: "Prensa francesa", d: "", p: 8 },
+    { id: "q3", n: "Café italiano", d: "", p: 8 },
+    { id: "q4", n: "Moca Nutella Verde Casa", d: "Café italiano, leite vaporizado e Nutella.", p: 14 },
+    { id: "q5", n: "Moca Mineiro Verde Casa", d: "Café italiano, leite vaporizado e doce de leite.", p: 14 },
+    { id: "q6", n: "Capuccino Brasileiro", d: "Leite vaporizado com preparado de capuccino feito na casa. Já vai adoçado.", p: 12 },
+    { id: "q7", n: "Capuccino Mineiro", d: "Leite vaporizado com preparado de capuccino feito na casa, adoçado e com doce de leite.", p: 14 },
+    { id: "q8", n: "Latte da Casa", d: "Café coado tradicional com leite vaporizado.", p: 10 },
+    { id: "q9", n: "Latte da Casa Veg", d: "Café coado com bebida vegetal vaporizada. Não possui leite animal, castanhas ou soja.", p: 12 },
+    { id: "q10", n: "Chá do dia", d: "Consulte o sabor do dia.", p: 6 },
+    { id: "q11", n: "Chocolate quente tradicional", d: "", p: 15 },
+    { id: "q12", n: "Chocolate quente com chantilly", d: "", p: 18 }
   ],
   "Gelados": [
-    { id: "ge1", n: "Iced latte", d: "Espresso, leite gelado e gelo.", p: 16 },
-    { id: "ge2", n: "Chá gelado de hibisco", d: "Hibisco com laranja e um toque de canela.", p: 12 },
-    { id: "ge3", n: "Soda italiana", d: "Xarope da casa, água com gás e gelo.", p: 15 },
-    { id: "ge4", n: "Suco natural", d: "Fruta da estação, batido na hora.", p: 12 }
+    { id: "g1", n: "Café Mousse", d: "Creme de café com leite.", p: 13 },
+    { id: "g2", n: "Café Mousse Caramelo", d: "Creme de café com leite e caramelo salgado da casa.", p: 15 },
+    { id: "g3", n: "Café Mousse Veg", d: "Creme de café com bebida vegetal feita na casa. Não possui leite animal, castanhas ou soja.", p: 15 },
+    { id: "g4", n: "Capuccino Gelado", d: "Feito com sorvete artesanal da casa e finalizado com chantilly.", p: 15 },
+    { id: "g5", n: "Orange Coffee", d: "Café na prensa francesa, suco de laranja, toque de mel e gelo.", p: 15 },
+    { id: "g6", n: "Affogato", d: "Café na prensa francesa com sorvete artesanal da casa.", p: 15 },
+    { id: "g7", n: "Chocolate gelado com chantilly", d: "", p: 18 },
+    { id: "g8", n: "Soda italiana", d: "Consulte os sabores disponíveis no dia.", p: 16 },
+    { id: "g9", n: "Limonada suíça", d: "", p: 20 },
+    { id: "g10", n: "Suco natural", d: "Sem adição de açúcar. Abacaxi com hortelã, amora, mirtilo, morango, frutas vermelhas, laranja com acerola, limão com capim cidreira, manga, maracujá e outros. Consulte os sabores do dia.", p: 20 },
+    { id: "g11", n: "Água sem gás", d: "", p: 4 },
+    { id: "g12", n: "Água com gás", d: "", p: 6 }
+  ],
+  "Toasts & sanduíches": [
+    { id: "t1", n: "Toast queijo e mel", d: "Fatias de pão rústico artesanal, queijo tostado com toque de mel.", p: 20 },
+    { id: "t2", n: "Toast Margherita", d: "Fatias de pão rústico artesanal, queijo cremoso, tomatinhos confitados e pesto da casa.", p: 20 },
+    { id: "t3", n: "Toast abacate com ovos", d: "Sazonal. Pão rústico artesanal, creme de abacate e ovo frito. Escolha o ponto da sua gema.", p: 20 },
+    { id: "t4", n: "Brie com parma", d: "Sanduíche no pão rústico artesanal com queijo brie, presunto parma e geleia de bacon.", p: 30 },
+    { id: "t5", n: "Brie com damascos", d: "Sanduíche no pão rústico artesanal com queijo brie e geleia de damascos.", p: 30 },
+    { id: "t6", n: "Maçã de peito cremosa", d: "Sanduíche no pão rústico artesanal com maçã de peito desfiada e mix de queijos.", p: 30 },
+    { id: "t7", n: "Croque Madame", d: "Sanduíche no pão petrópolis artesanal, cremoso, com muito queijo e presunto, finalizado com ovo frito.", p: 30 },
+    { id: "t8", n: "Focaccia peito de peru", d: "Focaccia artesanal, creme de queijo, peito de peru, tomatinhos, pesto e picles de cebola.", p: 30 },
+    { id: "t9", n: "Focaccia vegana", d: "Focaccia artesanal com antepasto de abobrinha com cogumelos feito na casa.", p: 30 },
+    { id: "t10", n: "Focaccia frango cremoso", d: "Focaccia artesanal, creme de queijo e frango desfiado.", p: 30 },
+    { id: "t11", n: "Ovos mexidos", d: "Ovos mexidos cremosos servidos com fatias de pão rústico artesanal.", p: 15 },
+    { id: "t12", n: "Brunch especial", d: "Ovos mexidos cremosos, tomatinhos confit e antepasto de abobrinha com cogumelos.", p: 18 }
+  ],
+  "Croissants & pão de queijo": [
+    { id: "c1", n: "Croissant tradicional", d: "Quentinho, perfeito para acompanhar uma bebida.", p: 17 },
+    { id: "c2", n: "Croissant peito de peru", d: "Mix de queijos, peito de peru e tomatinhos confitados.", p: 30 },
+    { id: "c3", n: "Croissant carne poró", d: "Maçã de peito desfiada e patê de alho-poró.", p: 30 },
+    { id: "c4", n: "Croissant carne e gorgonzola", d: "Maçã de peito desfiada e creme de queijo gorgonzola.", p: 30 },
+    { id: "c5", n: "Pão de queijo tradicional", d: "Pão de queijo artesanal feito na casa, servido quentinho.", p: 6 },
+    { id: "c6", n: "Pão de queijo carne poró", d: "Recheado com maçã de peito desfiada e patê de alho-poró.", p: 15 },
+    { id: "c7", n: "Pão de queijo frango cheese", d: "Recheado com frango desfiado e cream cheese.", p: 15 },
+    { id: "c8", n: "Crepioca frango cheese", d: "Recheada com frango desfiado e cream cheese.", p: 25 },
+    { id: "c9", n: "Crepioca maçã de peito", d: "Recheada com maçã de peito desfiada e patê de alho-poró.", p: 25 }
+  ],
+  "Doces": [
+    { id: "d1", n: "Bolo caseiro tradicional", d: "Consulte os sabores do dia. Todos os bolos são feitos na casa.", p: 12 },
+    { id: "d2", n: "Bolo caseiro com cobertura", d: "Consulte os sabores do dia. Todos os bolos são feitos na casa.", p: 15 },
+    { id: "d3", n: "Brownie com sorvete artesanal", d: "Brownie com sorvete artesanal da casa.", p: 20 },
+    { id: "d4", n: "Gelato Verde Casa", d: "Morango, manga e frutas vermelhas.", p: 18 },
+    { id: "d5", n: "Bolo gelado de capim-santo", d: "Geladinho e refrescante, acompanhado de caramelo salgado da casa.", p: 20 },
+    { id: "d6", n: "Creme de papaya com cassis e amêndoas", d: "", p: 20 },
+    { id: "d7", n: "Croissant doce recheado", d: "Romeu e Julieta, doce de leite com queijo ou Nutella.", p: 28 },
+    { id: "d8", n: "Pão de queijo doce recheado", d: "Romeu e Julieta, doce de leite ou Nutella.", p: 10 }
   ]
 };
 const tabs = $("#tabs"), dishes = $("#dishes"); let curTab = Object.keys(MENU)[0];
 tabs.innerHTML = Object.keys(MENU).map((k, i) => `<button role="tab" type="button" aria-selected="${i === 0}" data-t="${k}">${k}</button>`).join("");
 function renderMenu(){
-  dishes.innerHTML = MENU[curTab].map(d => `<article class="dish"><div class="row"><h3>${d.n}</h3><span class="dots" aria-hidden="true"></span><span class="price">${brl(d.p)}</span></div><button class="add" type="button" data-add="${d.id}" aria-label="Adicionar ${d.n} ao pedido"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><p>${d.d}</p>${d.fav ? `<span class="fav">${d.fav}</span>` : ""}</article>`).join("");
+  dishes.innerHTML = MENU[curTab].map(d => `<article class="dish"><div class="row"><h3>${d.n}</h3><span class="dots" aria-hidden="true"></span><span class="price">${brl(d.p)}</span></div><button class="add" type="button" data-add="${d.id}" aria-label="Adicionar ${d.n} ao pedido"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>${d.d ? `<p>${d.d}</p>` : ""}</article>`).join("");
 }
 tabs.addEventListener("click", e => { const b = e.target.closest("[data-t]"); if (!b || b.dataset.t === curTab) return; curTab = b.dataset.t; $$("[data-t]", tabs).forEach(x => x.setAttribute("aria-selected", x === b)); if (RM) { renderMenu(); return; } dishes.classList.add("fade"); setTimeout(() => { renderMenu(); dishes.classList.remove("fade"); }, 300); });
 renderMenu();
 dishes.addEventListener("click", e => { const b = e.target.closest("[data-add]"); if (!b) return; const d = Object.values(MENU).flat().find(x => x.id === b.dataset.add); ADD.fn({ id: d.id, name: d.n, price: d.p }); b.classList.add("done"); setTimeout(() => b.classList.remove("done"), 900); });
 
 const tray = new Map(), fab = $("#fab");
-try { JSON.parse(localStorage.getItem("vc2-tray") || "[]").forEach(x => tray.set(x.id, x)); } catch (e) {}
+try { JSON.parse(localStorage.getItem("vc3-tray") || "[]").forEach(x => tray.set(x.id, x)); } catch (e) {}
 function renderTray(){
   const arr = [...tray.values()], n = arr.reduce((a, b) => a + b.q, 0), tot = arr.reduce((a, b) => a + b.q * b.price, 0);
   $("#fabCnt").textContent = n; $("#fabTot").textContent = brl(tot); $("#traySum").textContent = brl(tot); fab.classList.toggle("show", n > 0);
   $("#trayList").innerHTML = arr.length ? arr.map(x => `<li><div><b>${x.name}</b><small>${brl(x.price)} cada</small></div><div class="qty"><button type="button" data-dec="${x.id}" aria-label="Remover um">−</button><span>${x.q}</span><button type="button" data-inc="${x.id}" aria-label="Adicionar um">+</button></div></li>`).join("") : `<li class="empty-row"><p class="empty">Seu pedido está vazio.</p></li>`;
   const msg = "Olá, Verde Casa! Gostaria de pedir:\n" + arr.map(x => `• ${x.q}x ${x.name}`).join("\n") + `\nTotal estimado: ${brl(tot)}`;
   $("#traySend").href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
-  try { localStorage.setItem("vc2-tray", JSON.stringify(arr)); } catch (e) {}
+  try { localStorage.setItem("vc3-tray", JSON.stringify(arr)); } catch (e) {}
 }
 ADD.fn = item => { const c = tray.get(item.id); tray.set(item.id, c ? { ...c, q: c.q + 1 } : { ...item, q: 1 }); renderTray(); };
 $("#trayList").addEventListener("click", e => { const i = e.target.closest("[data-inc]"), d = e.target.closest("[data-dec]"); if (i) tray.get(i.dataset.inc).q++; if (d) { const x = tray.get(d.dataset.dec); x.q--; if (x.q <= 0) tray.delete(x.id); } renderTray(); });
