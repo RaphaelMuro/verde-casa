@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Verde Casa · Floricultura &amp; Cafeteria em Divinópolis</title>
+<meta name="description" content="Floricultura e cafeteria numa casa colonial do São Judas, em Divinópolis. Cafés especiais, croissants, pão de queijo, plantas e arranjos.">
+<meta name="theme-color" content="#15241b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Verde Casa · Floricultura &amp; Cafeteria">
+<meta property="og:description" content="Um café entre flores, numa casa colonial do São Judas, em Divinópolis.">
+<meta property="og:image" content="img/fachada.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/vendor/lenis.min.js" defer></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <nav class="l" aria-label="Seções">
+      <a href="#cafes" data-scroll>Cafés</a>
+      <a href="#cardapio" data-scroll>Cardápio</a>
+      <a href="#floricultura" data-scroll>Floricultura</a>
+    </nav>
+    <a class="mark" href="#inicio" data-scroll aria-label="Verde Casa, início"><b>Verde <em>Casa</em></b><small>Floricultura &amp; Cafeteria</small></a>
+    <nav class="r" aria-label="Contato">
+      <a href="#visite" data-scroll>Visite</a>
+      <a href="https://www.instagram.com/verdecasa_/" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn solid" href="https://wa.me/5537998300471" target="_blank" rel="noopener">Pedir</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-bg" aria-hidden="true"><img src="img/varanda.jpg" alt=""></div>
+  <canvas id="glow" aria-hidden="true"></canvas>
+  <div class="hero-in wrap">
+    <span class="label">Floricultura &amp; Cafeteria · Divinópolis</span>
+    <h1><span>Verde</span> <span>Casa</span></h1>
+    <div class="orn" aria-hidden="true"><i></i></div>
+    <p class="lead">Café passado com calma, croissant saído do forno e flores por todos os cantos de uma casa colonial no São Judas.</p>
+    <span class="status" id="status"><i></i><span>Rua Fagundes Varela, 2370</span></span>
+    <div class="ctas">
+      <a class="btn solid" href="#cafes" data-scroll>Conheça os cafés</a>
+      <a class="btn light" href="#visite" data-scroll>Como chegar</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<section class="intro" id="sobre">
+  <div class="wrap grid">
+    <figure class="photo arch rv" data-par>
+      <img src="img/fachada.jpg" alt="Fachada da Verde Casa com vasos e plantas penduradas" loading="lazy">
+      <span class="ph">Foto</span>
+    </figure>
+    <div>
+      <span class="label rv">A casa</span>
+      <h2 class="rv">Um café entre flores, numa casa de <em>outro tempo</em>.</h2>
+      <div class="body rv">
+        <p>A Verde Casa nasceu de dois amores que combinam: flores e café. Numa casa colonial cercada de plantas, a floricultura divide o espaço com uma cafeteria que faz tudo na hora, do pão de queijo ao croissant recheado.</p>
+        <p>É o tipo de lugar para sentar sem pressa, conversar baixinho e sair com um arranjo debaixo do braço.</p>
+      </div>
+      <p class="sign rv">Entre, a casa é sua.</p>
+      <div class="facts rv">
+        <div><b>4,4</b><span>nota no Google, 33 avaliações</span></div>
+        <div><b>Flores</b><span>e café, na mesma casa</span></div>
+        <div><b>São Judas</b><span>Divinópolis, MG</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cafes" id="cafes">
+  <div class="wrap">
+    <div class="head center">
+      <span class="label rv">Cafés da casa</span>
+      <h2 class="rv">Escolha o seu, <em>a gente serve</em>.</h2>
+      <div class="orn" aria-hidden="true"><i></i></div>
+      <p class="rv">Passe o mouse ou toque em um café para ver a xícara sendo servida. Gostou? Adicione ao pedido e envie pelo WhatsApp.</p>
+    </div>
+    <div class="cpm" id="cpm">
+      <div class="cpm-list" role="radiogroup" aria-label="Cafés" id="cpmList"></div>
+      <div class="cpm-stage">
+        <svg class="stage" id="cpmSvg" viewBox="0 0 360 400" aria-hidden="true"></svg>
+        <div class="cpm-info"><span class="d" id="cpmDesc"></span><button class="add-btn" type="button" id="cpmAdd">Adicionar</button></div>
+        <p class="sr" aria-live="polite" id="cpmLive"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mesa" aria-label="Na mesa">
+  <div class="wrap">
+    <div class="strip">
+      <figure class="photo rv" data-par><img src="img/cafe.jpg" alt="Café na xícara com bolos na mesa" loading="lazy"><figcaption>Café coado e bolo da casa</figcaption></figure>
+      <figure class="photo arch rv" data-par><img src="img/bolo.jpg" alt="Fatia de bolo servida no prato de barro" loading="lazy"><figcaption>Feito aqui, servido no barro</figcaption></figure>
+      <figure class="photo rv" data-par><img src="img/cardapio.jpg" alt="Cardápio aberto sobre a toalha xadrez" loading="lazy"><figcaption>Toalha xadrez e cardápio na mesa</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="cardapio">
+  <div class="wrap">
+    <div class="head center">
+      <span class="label rv">Cardápio</span>
+      <h2 class="rv">Feito na hora, <em>do jeito mineiro</em>.</h2>
+      <div class="orn" aria-hidden="true"><i></i></div>
+      <p class="rv">Os preferidos de quem já passou por aqui estão marcados. Toque no + para montar seu pedido.</p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="dishes" id="dishes" role="tabpanel"></div>
+    <p class="menu-note">Itens e valores ilustrativos para apresentação.</p>
+  </div>
+</section>
+
+<section class="flor" id="floricultura">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="label rv">Floricultura</span><h2 class="rv">Flores para levar, <em>presentear</em> e ficar.</h2></div>
+      <p class="rv">Do lado de cá da casa, plantas, vasos e flores escolhidos com cuidado. Arranjos são montados na hora e as encomendas saem com o mesmo carinho do forno.</p>
+    </div>
+    <div class="trio">
+      <article class="rv"><figure class="photo arch" data-par><img src="img/presentes.jpg" alt="Estante com plantas, vasos e presentes" loading="lazy"><span class="ph">Foto</span></figure><h3>Plantas, vasos &amp; presentes</h3><p>Folhagens, flores de vaso, cerâmicas e mimos escolhidos com cuidado. Arranjos montados sob encomenda.</p></article>
+      <article class="rv"><figure class="photo arch" data-par><img src="img/jardim.jpg" alt="Fachada com plantas penduradas e vasos de barro" loading="lazy"><span class="ph">Foto</span></figure><h3>Uma casa cheia de verde</h3><p>Samambaias penduradas, vasos de barro e luzinhas: a própria casa é a vitrine da floricultura.</p></article>
+      <article class="rv"><figure class="photo arch" data-par><img src="img/varanda.jpg" alt="Mesa com toalha xadrez na varanda" loading="lazy"><span class="ph">Foto</span></figure><h3>Encontros na varanda</h3><p>Cafés da manhã, aniversários pequenos e reuniões entre plantas e flores.</p></article>
+    </div>
+    <div class="cta rv">
+      <p>Conte o que você imaginou. A gente responde pelo WhatsApp.</p>
+      <a class="btn dark" href="https://wa.me/5537998300471?text=Ol%C3%A1%2C%20Verde%20Casa!%20Gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Fazer uma encomenda</a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" aria-label="Avaliações">
+  <div class="wrap">
+    <span class="label">O que dizem da casa</span>
+    <div class="slides" id="slides"></div>
+    <div class="dots" id="dots"></div>
+    <p class="score"><span class="stars" aria-hidden="true">★★★★☆</span>&nbsp; 4,4 no Google · 33 avaliações</p>
+  </div>
+</section>
+
+<section class="visit" id="visite">
+  <div class="wrap grid">
+    <div>
+      <span class="label rv">Visite</span>
+      <h2 class="rv">A porta <em>está aberta</em>.</h2>
+      <table class="hours" id="hours" aria-label="Horário de funcionamento"></table>
+      <p class="now" id="now"></p>
+    </div>
+    <div class="card rv">
+      <figure class="photo" data-par><img src="img/entrada.jpg" alt="Entrada da Verde Casa ao anoitecer" loading="lazy"><span class="ph">Foto</span></figure>
+      <div class="line"><div><b>Rua Fagundes Varela, 2370</b><small>São Judas · Divinópolis, MG · 35501-250</small></div><button class="copy" type="button" data-copy="Rua Fagundes Varela, 2370 - São Judas, Divinópolis - MG, 35501-250">Copiar</button></div>
+      <div class="line"><div><b>(37) 3112-8527</b><small>Telefone</small></div><button class="copy" type="button" data-copy="(37) 3112-8527">Copiar</button></div>
+      <div class="line"><div><b>(37) 99830-0471</b><small>WhatsApp</small></div><button class="copy" type="button" data-copy="(37) 99830-0471">Copiar</button></div>
+      <div class="btns">
+        <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Verde+Casa+Rua+Fagundes+Varela+2370+Divin%C3%B3polis" target="_blank" rel="noopener">Abrir no mapa</a>
+        <a class="btn dark" href="https://www.instagram.com/verdecasa_/" target="_blank" rel="noopener">@verdecasa_</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big">Verde <em>Casa</em></div>
+    <div class="orn" aria-hidden="true"><i></i></div>
+    <div class="row"><span>Floricultura &amp; Cafeteria · Divinópolis, MG</span><a href="https://www.instagram.com/verdecasa_/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/5537998300471" target="_blank" rel="noopener">WhatsApp</a><a href="privacidade.html">Aviso de privacidade</a></div>
+    <p class="credits">Animação dos cafés baseada no Coffee Pour Menu, de Aakash Mehra.</p>
+    <p class="dev">Desenvolvido por <strong>Raphael Muro</strong></p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Atalhos">
+  <a href="#cafes" data-scroll data-sec="cafes">Cafés</a>
+  <a href="#cardapio" data-scroll data-sec="cardapio">Cardápio</a>
+  <a href="#floricultura" data-scroll data-sec="floricultura">Flores</a>
+  <a href="#visite" data-scroll data-sec="visite">Visite</a>
+</nav>
+
+<button class="tray-fab" type="button" id="fab" aria-label="Abrir meu pedido"><span class="cnt" id="fabCnt">0</span><span>Meu pedido</span><span class="tot" id="fabTot">R$ 0</span></button>
+<div class="drawer-bg" id="dbg"></div>
+<aside class="drawer" id="drawer" aria-label="Meu pedido" aria-hidden="true">
+  <button class="x" type="button" id="dx" aria-label="Fechar"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <span class="label">Seu pedido</span>
+  <h3>Meu pedido</h3>
+  <ul id="trayList"></ul>
+  <div class="sum"><span>Total estimado</span><b id="traySum">R$ 0</b></div>
+  <a class="btn solid" id="traySend" href="https://wa.me/5537998300471" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+  <p class="fine">O pedido abre no WhatsApp da Verde Casa para você confirmar.</p>
+</aside>
+</body>
+</html>
